@@ -47,6 +47,11 @@ This patch changes the existing English version; it does not work on the Japanes
 
 The expected ISO checksums are in the README inside the zip. Start a new game or load an in-game save, not an emulator save state.
 
+## Credits
+
+- **Original English PSP translation:** dorifutokurasu - [PSP Medical91 - Complete English Patch](https://retrogametalk.com/threads/psp-medical91-complete-english-patch.72089/) on RetroGameTalk. Both patches here build on that work.
+- **This version:** Radamantis07. The script was checked against the Japanese original with Claude, with another pass using ChatGPT. The technical changes were made with Claude.
+
 ## Notes
 
 *Medical 91* belongs to its developers and publishers. This is an unofficial, free fan project.
